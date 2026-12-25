@@ -3,6 +3,7 @@ import ProfessionalExperience from "@/components/home/professional-experience";
 import ProfileDescription from "@/components/home/profile-description";
 import ProfileHeader from "@/components/home/profile-header";
 import SideProjects from "@/components/home/side-projects";
+import LandscapeFooter from "@/components/landscape-footer";
 import { Reveal } from "@/components/reveal";
 import SectionBorder from "@/components/section-border";
 import { Spotlight } from "@/components/ui/spotlight";
@@ -33,6 +34,7 @@ function App() {
           </Fragment>
         ))}
       </div>
+      <LandscapeFooter />
     </>
   );
 }
