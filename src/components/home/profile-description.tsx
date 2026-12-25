@@ -11,17 +11,16 @@ const ProfileDescription = ({
   description = (
     <span>
       <span className="font-medium text-foreground italic">
-        I&apos;ve been building software for five years, and right now
-        I&apos;m focused on agent-native applications.
+        I&apos;m a software engineer building agent-native applications.
       </span>{" "}
-      At Intozi, I work with vision AI and vision-language models, building the
-      pipelines, evaluation and product features that turn raw model output
-      into something people can rely on. I started out here on real-time video
-      infrastructure, spent a year shipping product at Plane, and came back to
-      work closer to the models. Day to day, I direct a swarm of agents: I make
-      the decisions, they build.{" "}
+      Across Intozi and Plane, I&apos;ve worked on everything from real-time
+      video infrastructure to user-facing product. Right now I&apos;m at
+      Intozi, taking the raw output of vision AI and vision-language models and
+      turning it into something people can rely on, through pipelines,
+      evaluation and product features. A swarm of agents
+      does the building, and I make the decisions.{" "}
       <span className="font-medium text-foreground italic">
-        What matters to me is impact, not tooling debates.
+        What I care about is impact, not tooling debates.
       </span>
     </span>
   ),
